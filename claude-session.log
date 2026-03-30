@@ -1,0 +1,19 @@
+# Claude Session Log
+
+## Session: landing page correction
+## Date: 2026-03-29
+## Working Directory: C:\Users\91888\Desktop\expense-tracker\templates
+
+### Actions Performed:
+
+1. **Fixed duplicate hero-preview div in landing.html**
+   - File: templates/landing.html
+   - Issue: The `hero-preview` div (lines 26-71) was duplicated at lines 84-130
+   - Resolution: Removed the duplicate section including stray closing tags
+
+### Files Modified:
+- C:\Users\91888\Desktop\expense-tracker\templates\landing.html
+
+### Notes:
+- Previous session context was recovered from .claude folder
+- Original session dealt with Flask installation issues for the expense-tracker app
